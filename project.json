@@ -1,0 +1,7 @@
+{
+  "name": "py-sales-studio",
+  "title": "Py Sales Studio",
+  "kind": "python",
+  "index": 2,
+  "description": "A functional Python analysis project for py sales studio using deterministic sample data and a generated report."
+}
